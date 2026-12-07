@@ -1,5 +1,7 @@
 # Formalization of `horn-theorem-convex-hulls-1969`
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of W. A. Horn, *"A Theorem on Convex Hulls"*, Journal of Research of the National Bureau of Standards—B. Mathematical Sciences, Vol. 73B, No. 4 (October–December 1969), pp. 307–308, proved under standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Source & Attribution
